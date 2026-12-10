@@ -1,2 +1,1 @@
-# Primaladmin
-мя․ρяιмαlg
+мя․ρяιмαlg,
